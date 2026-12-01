@@ -24,7 +24,7 @@
 - **GoldyJewels Favorit** — galeri foto perhiasan pilihan
 - **About** — penjelasan singkat tentang brand
 - **Popular Products** — kartu produk dengan gambar, nama, dan deskripsi
-- **Modal detail produk** lewat tombol *Lihat Selengkapnya*
+- **Modal detail produk** (nama, deskripsi, dan bahan) lewat tombol *Lihat Selengkapnya*
 - **Wishlist** ❤️ — tambah/hapus produk favorit menggunakan PHP session
 - **Contact Us / Feedback** — form nama, email, dan pesan dengan validasi JavaScript dan popup konfirmasi
 - **Peta lokasi** (Google Maps embed)
@@ -66,7 +66,7 @@ Data produk disimpan dalam array PHP. Halaman utama menampilkan 8 produk populer
 ## 📁 Struktur Folder
 
 ```
-a112415648/
+GoldyJewels/
 ├── img/          # Gambar produk, banner, dan ikon media sosial
 ├── index.php     # Halaman utama
 ├── form.php      # Halaman Gift Finder (form rekomendasi)
@@ -83,12 +83,16 @@ a112415648/
 Karena menggunakan PHP, proyek ini perlu dijalankan lewat web server lokal seperti **XAMPP**.
 
 1. Install [XAMPP](https://www.apachefriends.org/) jika belum punya.
-2. Salin folder proyek `a112415648` ke dalam folder `htdocs`
-   (contoh: `C:\xampp\htdocs\a112415648`).
-3. Jalankan **Apache** lewat XAMPP Control Panel.
-4. Buka browser dan akses:
+2. Download atau clone repositori ini:
    ```
-   http://localhost/a112415648/
+   git clone https://github.com/USERNAME/GoldyJewels.git
+   ```
+3. Salin folder `GoldyJewels` ke dalam folder `htdocs`
+   (contoh: `C:\xampp\htdocs\GoldyJewels`).
+4. Jalankan **Apache** lewat XAMPP Control Panel.
+5. Buka browser dan akses:
+   ```
+   http://localhost/GoldyJewels/
    ```
 
 ---
@@ -101,8 +105,15 @@ Karena menggunakan PHP, proyek ini perlu dijalankan lewat web server lokal seper
 
 ---
 
+## 👤 Author
+
+- **Nama:** *(isi nama kamu)*
+- **Kampus:** Universitas Dian Nuswantoro *(sesuaikan jika berbeda)*
+- **GitHub:** *(isi link GitHub kamu)*
+- **LinkedIn / Email:** *(isi kontak kamu)*
+
 ---
 
 ## 📄 Lisensi
 
-Proyek ini dibuat untuk keperluan pembelajaran.
+Proyek ini dibuat sebagai bagian dari **portofolio pribadi**. Seluruh desain dan kode merupakan hasil karya penulis. Gambar produk hanya digunakan sebagai contoh tampilan dan bukan untuk keperluan komersial.
